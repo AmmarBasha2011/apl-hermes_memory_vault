@@ -1,0 +1,20 @@
+{
+  "name": "hermes_memory_vault",
+  "package": "hermes-memory-vault",
+  "version": "1.0.0",
+  "title": "مكتبة hermes_memory_vault — مكتبة memory_vault للغة APL للغة APL",
+  "description": "مكتبة memory_vault للغة APL. كلمات عربية للغة APL تلف حزمة memory_vault.",
+  "entry": "hermes_memory_vault_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hermes-memory-vault"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hermes_memory_vault"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hermes_memory_vault"
+}
